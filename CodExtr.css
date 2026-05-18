@@ -1,0 +1,30 @@
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.esq{
+    text-align: center;
+    width: calc(100% / 3);
+}
+
+.cntr{
+    text-align: center;
+    width: calc(100% / 3);
+}
+
+.dir{
+    text-align: center;
+    width: calc(100% / 3);
+}
+.fontecor{
+    text-align: center;
+    font-size: 3em;
+    color: crimson;
+}
+.FntCrSec{
+    font-size: 2em;
+    color: rgb(161, 0, 161);
+    text-align: center;
+}
